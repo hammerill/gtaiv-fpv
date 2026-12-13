@@ -184,7 +184,8 @@ bool load() {
     // aspect) when Windows has the shader compiler: then F8 offers it.
     if (video::start()) cfg.flags |= FPV_INIT_VIDEO_FEED;
     // F8 > About: the mod's build next to libfpv's, for bug reports.
-    cfg.host_name = "GTA IV FPV";
+    cfg.host_title = "libfpv for Grand Theft Auto IV";
+    cfg.host_name = "gtaiv-fpv";  // short: also the recordings folder
     cfg.host_build = GTAIV_FPV_BUILD;
     cfg.host_url = "https://github.com/hammerill/gtaiv-fpv";
     fpv_result r = fpv.fpv_global_init(&cfg);
